@@ -1,6 +1,6 @@
-function sayHello(){
-    console.log("Hello!");
+function greet(name){
+    console.log("Hello "+ name);
 
 }
-sayHello();
-
+greet("Nethma");
+greet("Kasun");
