@@ -1,3 +1,10 @@
-const name = "Nethma";
-const course = "HNDIT;"
-console.log(`My name is ${name}.I study ${course}.`);
+const student = {
+  name: "Nethma",
+  course: "HNDIT"
+};
+
+const greetStudent = (student) => {
+  console.log(`Hello ${student.name}. Welcome to ${student.course}!`);
+};
+
+greetStudent(student);
